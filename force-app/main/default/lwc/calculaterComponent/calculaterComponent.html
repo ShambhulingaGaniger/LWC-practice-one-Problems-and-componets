@@ -1,0 +1,10 @@
+<template>
+    <lightning-card  title="Calculater">
+        <div class="slds-p-horizontal_medium">
+            <lightning-input type="number" label="First Number"  onchange={handleFirstNumberChange}></lightning-input>
+            <lightning-input type="number" label="Second Number"  onchange={handleSecondNumberChange}></lightning-input>
+        </div>
+        <!-- buttons     -->
+     <c-calculation-child number1={number1} number2={number2}></c-calculation-child>
+    </lightning-card>
+</template>

@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Opportunity Details (Auto Updated)">
+
+        <!-- Show data -->
+        <template lwc:if={opportunity}>
+            <div class="slds-p-around_medium">
+                <p><strong>Name:</strong> {name}</p>
+                <p><strong>Close Date:</strong> {closeDate}</p>
+                <p><strong>Days Left:</strong> {daysLeft}</p>
+            </div>
+        </template>
+
+        <!-- Error -->
+        <template lwc:if={error}>
+            <div class="slds-p-around_medium">
+                <p style="color:red;">Error loading data</p>
+            </div>
+        </template>
+
+    </lightning-card>
+</template>

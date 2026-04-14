@@ -1,0 +1,14 @@
+<template>
+    <div class="slds-var-p-around_small">
+            <lightning-button class="slds-m-around_small" label="Add" onclick={handleAdd}></lightning-button>
+            <lightning-button class="slds-m-around_small" label="Subtract" onclick={handleSubtract}></lightning-button>
+            <lightning-button class="slds-m-around_small" label="Multiply" onclick={handleMultiply}></lightning-button>
+            <lightning-button class="slds-m-around_small" label="Divide" onclick={handleDivide}></lightning-button>
+        </div>
+        <template lwc:if={number1} && {number2}>
+            
+        <div class="slds-p-horizontal_medium">
+            <h1 label="Result" value={result}>Output: {result}</h1>
+        </div>
+        </template>
+</template>

@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="this is example of Rendering" class="slds-var-around-small">
+         <template for:each={arr} for:item="item">
+            <li key={item}>{item}</li>
+         </template>
+         <template for:each={ob} for:item="item">
+            <li key={item.id}>{item.name},{item.col}</li>
+         </template>
+         
+    </lightning-card>
+</template>

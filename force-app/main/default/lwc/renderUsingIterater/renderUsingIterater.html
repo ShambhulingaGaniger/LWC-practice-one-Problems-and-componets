@@ -1,0 +1,12 @@
+<template>
+    <template iterator:it={arr}>
+
+        <li key={it.value.id}>
+            <div lwc:if={it.first} class="ilst-a"></div>
+                First Element : {it.value.name}
+            <div lwc:if={it.last} class="ilst-b"></div>
+
+        </li>
+
+    </template>
+</template>

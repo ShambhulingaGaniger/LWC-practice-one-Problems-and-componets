@@ -1,0 +1,9 @@
+<template>
+    <lightning-input type="checkbox" label="Toggle Component" onchange={handleToggle}></lightning-input>
+    <template lwc:if={isComp}>
+        <p>Component is visible</p>
+    </template>
+    <template lwc:else>
+        <p>Component is hidden</p>
+    </template>
+</template>    
